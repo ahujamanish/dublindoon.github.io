@@ -1,0 +1,971 @@
+[
+ {
+  "name": "Party Starters",
+  "notes": [],
+  "items": [
+   {
+    "name": "French Fries",
+    "desc": "French fries with salt",
+    "portion": "250 g",
+    "price": "225"
+   },
+   {
+    "name": "Peri Peri Fries",
+    "desc": "French fries with peri-peri spice",
+    "portion": "250 g",
+    "price": "255"
+   },
+   {
+    "name": "Cheesy Fries",
+    "desc": "French fries with cheese melt",
+    "portion": "270 g",
+    "price": "285"
+   },
+   {
+    "name": "Garlic & Herb Cheese Bread",
+    "desc": "Garlic bread with cheese and herbs",
+    "portion": "5 pcs",
+    "price": "275"
+   },
+   {
+    "name": "Loaded Mexican Fries",
+    "desc": "Fries with fresh salsa & sour cream",
+    "portion": "270 g",
+    "price": "325"
+   },
+   {
+    "name": "Nachos with Cheese Sauce, Salsa & Sour Cream",
+    "desc": "Crisp nachos layered with cheese sauce and classic dips",
+    "portion": "250 g",
+    "price": "365"
+   },
+   {
+    "name": "Paneer Papad Fingers",
+    "desc": "Spiced papad crusted paneer fingers with mint chutney",
+    "portion": "250 g",
+    "price": "385"
+   },
+   {
+    "name": "Mushroom Cabana",
+    "desc": "Cheese & spinach stuffed crumb-fried mushrooms with chilli dip",
+    "portion": "250 g",
+    "price": "395"
+   },
+   {
+    "name": "Chicken Koliwada",
+    "desc": "Crispy, deeply spiced fried Punjabi style chicken pakoda",
+    "portion": "250 g",
+    "price": "425",
+    "spice": 1
+   },
+   {
+    "name": "Black Gold Mutton Pepper Fry",
+    "desc": "Hot & peppery dry mutton dish with black pepper, spices, curry leaves & onion",
+    "portion": "250 g",
+    "price": "555",
+    "spice": 1
+   },
+   {
+    "name": "Beer Battered Fish Fingers & Chips",
+    "desc": "Crisp beer-battered fish with fries, minted peas & tartar",
+    "portion": "300 g",
+    "price": "595"
+   },
+   {
+    "name": "Dublin Bay Shrimp",
+    "desc": "Garlic-butter shrimp in shell with garlic cloves, olives, cherry tomatoes, white wine & fresh herbs served with crusty bread",
+    "portion": "290 g",
+    "price": "595"
+   }
+  ]
+ },
+ {
+  "name": "The Dublin Kebabs, BBQ & Grill",
+  "notes": [],
+  "items": [
+   {
+    "name": "Mini Truffle Mushroom Cheese Bombs",
+    "desc": "Mini tandoori kulchas stuffed with mushrooms, cheese & truffle oil",
+    "portion": "5 pcs",
+    "price": "395"
+   },
+   {
+    "name": "Kala Channa Galouti Kebab",
+    "desc": "Soft melt-in-mouth black chickpea galouti with aromatic spices",
+    "portion": "5 pcs",
+    "price": "365"
+   },
+   {
+    "name": "Duplex Mushroom Tikka",
+    "desc": "Two-texture mushroom tikka with creamy herb marinade",
+    "portion": "220 g",
+    "price": "395"
+   },
+   {
+    "name": "Achaari Paneer Tikka",
+    "desc": "Paneer tikka marinated in tangy pickle spices",
+    "portion": "250 g",
+    "price": "395"
+   },
+   {
+    "name": "Hara Bhara Kebab",
+    "desc": "Crispy vegetarian kebab with a spiced blend of spinach, peas & garden vegetables topped with fried cashew",
+    "portion": "250 g",
+    "price": "375"
+   },
+   {
+    "name": "Makhmali Paneer Tikka",
+    "desc": "Paneer tikka marinated in cashew cream, cheese, hung curd & aromatic spices",
+    "portion": "250 g",
+    "price": "425"
+   },
+   {
+    "name": "Cheesy Nutty Masala Soya Chaap",
+    "desc": "Soya chaap stuffed with cheese & nuts tossed in bhunna masala",
+    "portion": "250 g",
+    "price": "375"
+   },
+   {
+    "name": "Chargrilled Sweet Potato",
+    "desc": "Spicy sweet potatoes served with Chimichurri sauce",
+    "portion": "250 g",
+    "price": "375",
+    "chef": true
+   },
+   {
+    "name": "Mini Mutton & Cheese Bombs",
+    "desc": "Mini tandoori kulchas stuffed with spiced mutton keema & cheese",
+    "portion": "5 pcs",
+    "price": "465"
+   },
+   {
+    "name": "Chef’s Favourite Roast Garlic Jalapeño Chicken",
+    "desc": "Chef's special chicken tenders cooked with overnight-roasted garlic and spicy jalapeño peppers",
+    "portion": "5 pcs",
+    "price": "445",
+    "chef": true
+   },
+   {
+    "name": "All Time Fav Chicken Tikka",
+    "desc": "Classic tandoori chicken tikka with aromatic spices",
+    "portion": "250 g",
+    "price": "445"
+   },
+   {
+    "name": "Rampuri Chicken Seekh Kebab",
+    "desc": "Spiced chicken seekh with royal Rampuri seasoning and butter jhol",
+    "portion": "5 pcs",
+    "price": "455"
+   },
+   {
+    "name": "Malai Cheese Chicken Tikka",
+    "desc": "Creamy chicken tikka with cheese, cardamom & mild spices",
+    "portion": "250 g",
+    "price": "475"
+   },
+   {
+    "name": "Sumac Roast Chicken",
+    "desc": "Roasted boneless chicken morsels with sumac cream & olive oil, served with sumac onion rings and mini naan",
+    "portion": "5 pcs",
+    "price": "495",
+    "chef": true
+   },
+   {
+    "name": "Chargrilled Mutton Chops",
+    "desc": "Mutton chops grilled in Tandoor tossed in special spicy glaze",
+    "portion": "250 g",
+    "price": "645"
+   },
+   {
+    "name": "OMG! Mutton Koobideh",
+    "desc": "Minced mutton skewers prepared on traditional flat skewers and served with mini naan",
+    "portion": "5 pcs",
+    "price": "665",
+    "chef": true
+   },
+   {
+    "name": "Kashundi Anar Fish Tikka",
+    "desc": "Fish tikka with mustard, pomegranate & spices",
+    "portion": "5 pcs",
+    "price": "625"
+   },
+   {
+    "name": "Chargrilled Prawns",
+    "desc": "Jumbo prawns grilled in Tandoor tossed in special spicy glaze served with Chimichurri sauce",
+    "portion": "6 pcs",
+    "price": "595"
+   }
+  ]
+ },
+ {
+  "name": "Sharing Platters",
+  "notes": [
+   "Share more, save more"
+  ],
+  "items": [
+   {
+    "name": "Tandoori Platter Vegetarian",
+    "desc": "Kala Chana Galouti Kebab (4), Duplex Mushroom Tikka (4), Achaari Paneer Tikka (4) & Cheesy Nutty Masala Soya Chaap (4) with Kachumbar Salad",
+    "portion": "16 pcs",
+    "price": "925",
+    "chef": true
+   },
+   {
+    "name": "Tandoori Platter Non Vegetarian",
+    "desc": "All Time Fav Chicken Tikka (4), Rampuri Chicken Seekh Kebab (4), Mutton Seekh Kebab (4) & Kashundi Anar Fish Tikka (4) with Kachumbar Salad",
+    "portion": "16 pcs",
+    "price": "1175",
+    "chef": true
+   }
+  ]
+ },
+ {
+  "name": "Chakhna & Chaats",
+  "notes": [],
+  "items": [
+   {
+    "name": "Masala Papad",
+    "desc": "Crisp papad topped with onion, tomato, chilli & chaat masala",
+    "portion": "250 g",
+    "price": "185"
+   },
+   {
+    "name": "Kala Channa Chaat",
+    "desc": "Spiced black chickpeas with onion, lemon & herbs",
+    "portion": "250 g",
+    "price": "265",
+    "chef": true
+   },
+   {
+    "name": "Peanut Masala",
+    "desc": "Peanuts tossed with onion, tomato, chilli & herbs",
+    "portion": "250 g",
+    "price": "245"
+   },
+   {
+    "name": "Corn Chaat",
+    "desc": "Sweet corn with onion, chilli, lime & chaat masala",
+    "portion": "250 g",
+    "price": "265"
+   },
+   {
+    "name": "Chinese Bhel",
+    "desc": "Crispy noodles tossed with vegetables in spicy & tangy sauces",
+    "portion": "250 g",
+    "price": "285"
+   },
+   {
+    "name": "Chicken Chaat",
+    "desc": "Spiced shredded chicken tikka with onion, tomato, cucumber, mayo & lime",
+    "portion": "250 g",
+    "price": "325",
+    "chef": true
+   }
+  ]
+ },
+ {
+  "name": "Tangra Chinatown",
+  "notes": [],
+  "items": [
+   {
+    "name": "Chinese Spring Rolls",
+    "desc": "Crisp pastry rolls with savoury spiced vegetable filling served with hot garlic sauce",
+    "portion": "6 pcs",
+    "price": "295"
+   },
+   {
+    "name": "Exotic Vegetables Salt & Pepper",
+    "desc": "Crispy vegetables wok-tossed with colourful peppers, garlic, chilli & black pepper served with sweet chilli sauce",
+    "portion": "250 g",
+    "price": "325"
+   },
+   {
+    "name": "Honey Chilli Sesame Potatoes",
+    "desc": "Crispy potatoes tossed with chilli, garlic, sesame & Tangra-style sauce",
+    "portion": "250 g",
+    "price": "325"
+   },
+   {
+    "name": "Tangra Chilli Paneer or Mushrooms",
+    "desc": "Crispy paneer or mushroom tossed with chilli, garlic & Tangra-style sauce",
+    "portion": "250 g",
+    "price": "395"
+   },
+   {
+    "name": "Firecracker Sichuan Pepper Tofu/Chicken",
+    "desc": "Fiery tofu/chicken with Sichuan pepper, chilli & garlic",
+    "portion": "250 g",
+    "price": "425",
+    "spice": 1
+   },
+   {
+    "name": "Chicken Salt & Pepper",
+    "desc": "Crispy chicken wok-tossed with colourful peppers, garlic, chilli & black pepper served with sweet chilli sauce",
+    "portion": "250 g",
+    "price": "325"
+   },
+   {
+    "name": "Tangra Chilli Chicken",
+    "desc": "Crispy chicken in spicy Tangra chilli-garlic sauce",
+    "portion": "250 g",
+    "price": "445"
+   },
+   {
+    "name": "Super Hot Sichuan Chicken Lollipops",
+    "desc": "Fried lollipops coated in mouth-numbing fiery sichuan pepper hot sauce",
+    "portion": "6 pcs",
+    "price": "465",
+    "spice": 2
+   },
+   {
+    "name": "Crispy Hot Chilli Basil Fish",
+    "desc": "Crispy fish tossed in chilli basil glaze",
+    "portion": "250 g",
+    "price": "585"
+   },
+   {
+    "name": "Bang Bang Golden Fried Prawns",
+    "desc": "Crisp golden fried prawns tossed in creamy spicy bang-bang sauce",
+    "portion": "250 g",
+    "price": "645",
+    "chef": true
+   }
+  ]
+ },
+ {
+  "name": "Chinatown Wok Station",
+  "notes": [
+   "Dry stir-fry or with sauce"
+  ],
+  "items": [
+   {
+    "name": "Exotic Vegetables",
+    "portion": "300 g",
+    "price": "395",
+    "sub": "Choose 1 vegetable / protein"
+   },
+   {
+    "name": "Tofu / Cottage Cheese",
+    "portion": "300 g",
+    "price": "425",
+    "sub": "Choose 1 vegetable / protein"
+   },
+   {
+    "name": "Chicken",
+    "portion": "300 g",
+    "price": "445",
+    "sub": "Choose 1 vegetable / protein"
+   },
+   {
+    "name": "Fish",
+    "portion": "300 g",
+    "price": "585",
+    "sub": "Choose 1 vegetable / protein"
+   },
+   {
+    "name": "Prawn",
+    "portion": "300 g",
+    "price": "595",
+    "sub": "Choose 1 vegetable / protein"
+   },
+   {
+    "name": "Mutton",
+    "portion": "300 g",
+    "price": "575",
+    "sub": "Choose 1 vegetable / protein"
+   },
+   {
+    "name": "Burnt Garlic",
+    "desc": "Bold & smoky, non-spicy sauce made by slow-roasting golden chopped garlic",
+    "sub": "Choose 1 sauce"
+   },
+   {
+    "name": "Kung Pao",
+    "desc": "Classic sweet, savoury, and tangy notes with spicy Sichuan pepper kick for tongue-numbing tingle",
+    "spice": 1,
+    "sub": "Choose 1 sauce"
+   },
+   {
+    "name": "Thai Chilli Basil",
+    "desc": "Fresh basil, fiery chillies, and deep sweet salty umami flavours",
+    "chef": true,
+    "sub": "Choose 1 sauce"
+   },
+   {
+    "name": "Indo-Chin",
+    "desc": "Indo-Chinese sauce with soy sauce, chilli sauce, tomato ketchup, garlic, ginger & green chillies",
+    "sub": "Choose 1 sauce"
+   }
+  ]
+ },
+ {
+  "name": "Momo",
+  "notes": [],
+  "items": [
+   {
+    "name": "Steamed Momo",
+    "portion": "6 pcs each",
+    "variants": [
+     {
+      "name": "Spinach, Corn & Cheese",
+      "desc": "Spinach, corn and cheese-filled dumplings, gently steamed and served with chutney.",
+      "price": "225"
+     },
+     {
+      "name": "Chicken",
+      "desc": "Juicy chicken-filled dumplings, steamed and served with spicy chutney.",
+      "price": "245"
+     },
+     {
+      "name": "Mutton",
+      "desc": "Spiced mutton-filled dumplings, steamed and served with chutney.",
+      "price": "265"
+     }
+    ]
+   },
+   {
+    "name": "Jhol Momo",
+    "portion": "6 pcs each",
+    "variants": [
+     {
+      "name": "Veg",
+      "desc": "Vegetable dumplings served in a warm, tangy and mildly spicy sesame-tomato broth.",
+      "price": "265"
+     },
+     {
+      "name": "Chicken",
+      "desc": "Chicken dumplings served in a warming, tangy and mildly spicy sesame-tomato broth.",
+      "price": "285"
+     },
+     {
+      "name": "Mutton",
+      "desc": "Mutton dumplings served in a warming, tangy and mildly spicy sesame-tomato broth.",
+      "price": "315"
+     }
+    ],
+    "chef": true
+   },
+   {
+    "name": "Kothey",
+    "portion": "6 pcs each",
+    "variants": [
+     {
+      "name": "Veg",
+      "desc": "Vegetable dumplings pan-fried until golden and crisp on one side.",
+      "price": "245"
+     },
+     {
+      "name": "Chicken",
+      "desc": "Chicken dumplings pan-fried until golden and crisp on one side.",
+      "price": "265"
+     },
+     {
+      "name": "Mutton",
+      "desc": "Mutton dumplings pan-fried until golden and crisp on one side.",
+      "price": "295"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Dublin Burgers",
+  "notes": [
+   "All served with fries and ranch dip. Multigrain brioche buns"
+  ],
+  "items": [
+   {
+    "name": "Dublin Beetroot & Feta Burger",
+    "desc": "Beetroot & veggie patty on a brioche bun with feta cream, fresh lettuce, tomato slices, pickled onions and melted cheddar cheese",
+    "portion": "1 burger with 50 g fries & 40 g ranch",
+    "price": "355",
+    "chef": true
+   },
+   {
+    "name": "Dublin Chicken Burger",
+    "desc": "Double chicken patty on a soft buttered brioche bun with smoky chipotle, fresh lettuce, tomato slices, pickled onions and melted cheddar cheese",
+    "portion": "1 burger with 50 g fries & 40 g ranch",
+    "price": "425",
+    "chef": true
+   },
+   {
+    "name": "Dublin Mutton Burger",
+    "desc": "Double mutton patty topped with half-fried egg, meat sauce, melted cheddar cheese, mint aioli, pickled onions on a soft, buttered brioche bun",
+    "portion": "1 burger with 50 g fries & 40 g ranch",
+    "price": "495",
+    "chef": true
+   }
+  ]
+ },
+ {
+  "name": "Soups & Salads",
+  "notes": [],
+  "items": [
+   {
+    "name": "Manchow Veg",
+    "desc": "Vegetable broth with finely chopped stir-fried vegetables, pungent aromatics, and crunchy deep-fried noodles",
+    "portion": "250 ml",
+    "price": "245",
+    "chef": true
+   },
+   {
+    "name": "Manchow Chicken",
+    "desc": "Chicken broth with finely chopped stir-fried vegetables, egg-drop, pungent aromatics, and crunchy deep-fried noodles",
+    "portion": "250 ml",
+    "price": "275",
+    "chef": true
+   },
+   {
+    "name": "Hot & Sour Veg",
+    "desc": "Spicy, tangy Indo-Chinese soup made with mixed vegetables and sauces",
+    "portion": "250 ml",
+    "price": "245",
+    "spice": 1
+   },
+   {
+    "name": "Hot & Sour Chicken",
+    "desc": "Spicy, tangy Indo-Chinese soup made with chicken, egg-drop, mixed vegetables and sauces",
+    "portion": "250 ml",
+    "price": "275",
+    "spice": 1
+   },
+   {
+    "name": "Tomato & Cream",
+    "desc": "Cream of tomato soup topped with golden, fried bread croutons",
+    "portion": "250 ml",
+    "price": "235"
+   },
+   {
+    "name": "Kachumbar Salad",
+    "desc": "Tangy slaw of raw cabbage, carrots, tomato, cucumber, onion, beetroot, coriander, chilli & lemon",
+    "portion": "250 ml",
+    "price": "195"
+   },
+   {
+    "name": "Raw Green Papaya Salad with Tamarind Dressing",
+    "desc": "Shredded papaya & carrot with sweet-spicy tamarind dressing, peanuts & chilli",
+    "portion": "250 ml",
+    "price": "345",
+    "spice": 1
+   },
+   {
+    "name": "Burrata Salad",
+    "desc": "Pesto, burrata, fresh rucola, cherry tomato, balsamic glaze, extra virgin olive oil, garlic butter crostini",
+    "portion": "250 ml",
+    "price": "495",
+    "chef": true
+   }
+  ]
+ },
+ {
+  "name": "Dublin Pizzeria",
+  "notes": [
+   "Authentic Neapolitan pizza or Roman-style thin-crust pizza",
+   "Add vegetables +₹35 · chicken +₹65 · extra cheese +₹75"
+  ],
+  "items": [
+   {
+    "name": "Margherita",
+    "desc": "Tomato sauce, fresh basil, fresh buffalo mozzarella, parmesan & olive oil",
+    "portion": "11\"",
+    "price": "475",
+    "sub": "Vegetarian Classics"
+   },
+   {
+    "name": "Marinara (No Cheese)",
+    "desc": "Tomato, garlic, oregano, evoo & basil",
+    "portion": "11\"",
+    "price": "425",
+    "sub": "Vegetarian Classics"
+   },
+   {
+    "name": "Parmesana e Rucola",
+    "desc": "Tomato sauce, fresh buffalo mozzarella, fresh rucola, parmesan",
+    "portion": "11\"",
+    "price": "545",
+    "sub": "Vegetarian Classics",
+    "chef": true
+   },
+   {
+    "name": "Spinach & Garlic",
+    "desc": "Tomato sauce, fresh buffalo mozzarella, garlic sauteed spinach, cherry tomato",
+    "portion": "11\"",
+    "price": "525",
+    "sub": "Vegetarian Classics"
+   },
+   {
+    "name": "Piccante",
+    "desc": "Tomato sauce, fresh buffalo mozzarella, bell peppers, cheddar, chilli, jalapenos, sliced paprika, chipotle",
+    "portion": "11\"",
+    "price": "575",
+    "sub": "Vegetarian Classics",
+    "spice": 1
+   },
+   {
+    "name": "Classic Vegetarian",
+    "desc": "Tomato sauce, fresh buffalo mozzarella, corn, black olive, caramelized onion, jalapeño, green bell pepper",
+    "portion": "11\"",
+    "price": "555",
+    "sub": "Vegetarian Classics"
+   },
+   {
+    "name": "Olives & Sundried Tomato",
+    "desc": "Tomato sauce, fresh buffalo mozzarella, olives, sun dried tomatoes, rosemary, roasted yellow bell pepper, parmesan",
+    "portion": "11\"",
+    "price": "585",
+    "sub": "Vegetarian Classics"
+   },
+   {
+    "name": "Quattro Formaggi",
+    "desc": "Tomato sauce, fresh buffalo mozzarella, cheddar, feta & parmesan with wild garlic and herbs",
+    "portion": "11\"",
+    "price": "625",
+    "sub": "Vegetarian Classics"
+   },
+   {
+    "name": "Burrata Pesto",
+    "desc": "Tomato sauce, fresh buffalo mozzarella, burrata, swirl of pesto",
+    "portion": "11\"",
+    "price": "595",
+    "sub": "Vegetarian Classics",
+    "chef": true
+   },
+   {
+    "name": "Spicy Chicken",
+    "desc": "Tomato sauce, fresh buffalo mozzarella, spicy chicken, jalapeño, fresh onion",
+    "portion": "11\"",
+    "price": "625",
+    "sub": "Non-Vegetarian Classics",
+    "spice": 1
+   },
+   {
+    "name": "Pesto Chicken",
+    "desc": "Tomato sauce, fresh buffalo mozzarella, oven-grilled pesto chicken, black olive, roasted yellow bell pepper, parmesan, swirl of pesto",
+    "portion": "11\"",
+    "price": "645",
+    "sub": "Non-Vegetarian Classics",
+    "chef": true
+   },
+   {
+    "name": "Pork Pepperoni",
+    "desc": "Tomato sauce, fresh buffalo mozzarella, spicy pork pepperoni",
+    "portion": "11\"",
+    "price": "675",
+    "sub": "Non-Vegetarian Classics",
+    "pork": true
+   },
+   {
+    "name": "Pollo Piccante",
+    "desc": "Tomato sauce, fresh buffalo mozzarella, spicy chicken, bell peppers, cheddar, chilli, sliced paprika, chipotle",
+    "portion": "11\"",
+    "price": "625",
+    "sub": "Non-Vegetarian Classics",
+    "spice": 1
+   }
+  ]
+ },
+ {
+  "name": "Indian Curries & More",
+  "group": "Mains",
+  "notes": [],
+  "items": [
+   {
+    "name": "Kadhai Tarkari",
+    "desc": "Mixed vegetables in spicy kadhai masala",
+    "portion": "350 g",
+    "price": "365"
+   },
+   {
+    "name": "Dublin Dal Makhani",
+    "desc": "Slow-cooked black dal finished with smoky charcoal & butter",
+    "portion": "350 g",
+    "price": "395",
+    "chef": true
+   },
+   {
+    "name": "Heeng Jeera Lehsuni Dal",
+    "desc": "Dal tempered with ghee, asafoetida, cumin & garlic",
+    "portion": "350 g",
+    "price": "325"
+   },
+   {
+    "name": "Paneer Butter Masala",
+    "desc": "Soft paneer in rich tomato-butter gravy",
+    "portion": "350 g",
+    "price": "415"
+   },
+   {
+    "name": "Palak Paneer",
+    "desc": "Soft paneer in spinach gravy",
+    "portion": "350 g",
+    "price": "415"
+   },
+   {
+    "name": "Jeera Dhaniya Aloo",
+    "desc": "Potatoes with cumin, coriander & spices",
+    "portion": "350 g",
+    "price": "295"
+   },
+   {
+    "name": "CTM Chicken Tikka Masala",
+    "desc": "Char-grilled chicken tikka in creamy tomato masala",
+    "portion": "350 g",
+    "price": "455"
+   },
+   {
+    "name": "Dublin Butter Chicken",
+    "desc": "Tandoor-grilled chicken tikka simmered in a rich, velvety tomato, butter, and cream sauce",
+    "portion": "350 g",
+    "price": "495",
+    "chef": true
+   },
+   {
+    "name": "Kadhai Chicken",
+    "desc": "Chicken cooked with onion, tomato, peppers & kadhai spices",
+    "portion": "350 g",
+    "price": "455",
+    "spice": 1
+   },
+   {
+    "name": "Mutton Rara",
+    "desc": "Mutton pieces & keema cooked together in rich spicy gravy",
+    "portion": "350 g",
+    "price": "625",
+    "chef": true
+   },
+   {
+    "name": "Pahaadi G.O.A.T. Curry",
+    "desc": "Mild Dehradun-inspired mutton curry",
+    "portion": "350 g",
+    "price": "595",
+    "chef": true
+   }
+  ]
+ },
+ {
+  "name": "Handi Biryanis & Rice",
+  "group": "Mains",
+  "notes": [],
+  "items": [
+   {
+    "name": "Subz Bahaar Biryani",
+    "desc": "Fragrant vegetable biryani with vegetables & herbs served with mint raita & masala onions",
+    "portion": "450 g",
+    "price": "375"
+   },
+   {
+    "name": "Murgh Biryani",
+    "desc": "Aromatic chicken biryani with saffron & fried onion served with mint raita & masala onions",
+    "portion": "450 g",
+    "price": "455"
+   },
+   {
+    "name": "Gosht Biryani",
+    "desc": "Fragrant mutton biryani with whole spices & fried onion served with mint raita & masala onions",
+    "portion": "450 g",
+    "price": "575"
+   },
+   {
+    "name": "Jeera Rice",
+    "desc": "Basmati rice tempered with cumin",
+    "portion": "450 g",
+    "price": "195"
+   },
+   {
+    "name": "Steamed Rice",
+    "desc": "Fragrant steamed basmati rice",
+    "portion": "450 g",
+    "price": "175"
+   }
+  ]
+ },
+ {
+  "name": "Indian Breads",
+  "group": "Mains",
+  "notes": [],
+  "items": [
+   {
+    "name": "Tandoori Roti",
+    "portion": "1 pc",
+    "price": "45"
+   },
+   {
+    "name": "Butter Tandoori Roti",
+    "portion": "1 pc",
+    "price": "55"
+   },
+   {
+    "name": "Butter Naan",
+    "portion": "1 pc",
+    "price": "85"
+   },
+   {
+    "name": "Garlic Naan",
+    "portion": "1 pc",
+    "price": "95"
+   },
+   {
+    "name": "Cheese Garlic Naan",
+    "portion": "1 pc",
+    "price": "145"
+   },
+   {
+    "name": "Missi Roti",
+    "portion": "1 pc",
+    "price": "125"
+   },
+   {
+    "name": "Lachha Paratha",
+    "portion": "1 pc",
+    "price": "95"
+   }
+  ]
+ },
+ {
+  "name": "Salad & Raita",
+  "group": "Mains",
+  "notes": [],
+  "items": [
+   {
+    "name": "The Indian Green Salad",
+    "desc": "Fresh sliced cucumber, tomato, carrot, onion, lemon & chaat masala",
+    "portion": "200 g",
+    "price": "155"
+   },
+   {
+    "name": "Mix Raita",
+    "portion": "200 g",
+    "price": "165"
+   },
+   {
+    "name": "Mint Raita",
+    "portion": "200 g",
+    "price": "165"
+   }
+  ]
+ },
+ {
+  "name": "Chinese Noodles & Rice",
+  "group": "Mains",
+  "notes": [],
+  "items": [
+   {
+    "name": "Vegetable Fried Rice",
+    "desc": "Wok-tossed rice with vegetables & aromatics",
+    "portion": "350 g",
+    "price": "285"
+   },
+   {
+    "name": "Egg Fried Rice",
+    "desc": "Wok-tossed rice with scrambled egg",
+    "portion": "350 g",
+    "price": "295"
+   },
+   {
+    "name": "Chicken & Egg Fried Rice",
+    "desc": "Wok-tossed rice with scrambled egg & chicken",
+    "portion": "350 g",
+    "price": "345",
+    "chef": true
+   },
+   {
+    "name": "Hakka Noodles",
+    "desc": "Wok-tossed noodles with vegetables & aromatics",
+    "portion": "350 g",
+    "price": "285"
+   },
+   {
+    "name": "Chilli Garlic Noodles",
+    "desc": "Noodles with chilli, garlic & vegetables",
+    "portion": "350 g",
+    "price": "295",
+    "spice": 1
+   },
+   {
+    "name": "Chicken & Egg Noodles",
+    "desc": "Noodles with chicken & egg",
+    "portion": "350 g",
+    "price": "345"
+   }
+  ]
+ },
+ {
+  "name": "Italian Pastas",
+  "group": "Mains",
+  "notes": [
+   "Choice of pasta: penne or spaghetti",
+   "Add vegetables +₹35 · chicken +₹65 · extra cheese +₹75"
+  ],
+  "items": [
+   {
+    "name": "Truffle Oil & Mushroom Cream",
+    "desc": "Creamy mushroom sauce with truffle aroma",
+    "portion": "350 g",
+    "price": "495",
+    "chef": true
+   },
+   {
+    "name": "Arrabbiata",
+    "desc": "Spicy tomato sauce with garlic & chilli",
+    "portion": "350 g",
+    "price": "395",
+    "spice": 1
+   },
+   {
+    "name": "Alfredo",
+    "desc": "Creamy parmesan sauce",
+    "portion": "350 g",
+    "price": "425"
+   },
+   {
+    "name": "Rose",
+    "desc": "Creamy tomato sauce with parmesan",
+    "portion": "350 g",
+    "price": "425"
+   },
+   {
+    "name": "Basil Pesto",
+    "desc": "Fresh basil, walnuts, garlic & parmesan sauce",
+    "portion": "350 g",
+    "price": "455"
+   },
+   {
+    "name": "Aglio Olio e Pepperoncini",
+    "desc": "Garlic, olive oil, chilli & parsley",
+    "portion": "350 g",
+    "price": "395",
+    "spice": 1
+   }
+  ]
+ },
+ {
+  "name": "Desserts",
+  "notes": [],
+  "items": [
+   {
+    "name": "Chocolate Walnut Brownie with Ice Cream",
+    "desc": "Rich dense chocolate fudge, toasted walnuts, scoop of vanilla ice cream, chocolate sauce",
+    "portion": "250 g",
+    "price": "295"
+   },
+   {
+    "name": "Irish Coffee Affogato",
+    "desc": "Vanilla ice cream with hot espresso shot & Irish cream liqueur",
+    "portion": "200 g",
+    "price": "325",
+    "chef": true
+   },
+   {
+    "name": "Vanilla Ice Cream",
+    "portion": "1 scoop",
+    "price": "155"
+   },
+   {
+    "name": "Garam Gulab Jamun",
+    "desc": "Fried milk balls soaked in rosewater scented syrup",
+    "portion": "2 pcs",
+    "price": "195"
+   }
+  ]
+ }
+]

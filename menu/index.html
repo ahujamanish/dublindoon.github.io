@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu — Doon</title>
+  <meta name="description" content="Browse and search the Doon menu." />
+  <style>
+    :root { --bg:#304433; --bg2:#38503b; --card:#3a5140; --gold:#e5b573; --cream:#f1e6d3; --muted:#b9b39f; --line:rgba(229,181,115,.28); --chili:#e8603c; }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    html { scroll-behavior:smooth; scroll-padding-top:150px; }
+    body { background:var(--bg); color:var(--cream); font-family:Georgia,"Times New Roman",serif; line-height:1.45; }
+    a { color:inherit; }
+    .wrap { max-width:860px; margin:0 auto; padding:0 20px; }
+
+    header.top { text-align:center; padding:48px 20px 20px; color:var(--gold); }
+    header.top a { text-decoration:none; }
+    header.top a { display:inline-block; }
+    header.top .logo { display:block; width:min(140px,36vw); height:auto; margin:0 auto; }
+    header.top p { font-size:1.1rem; letter-spacing:.2em; text-transform:uppercase; margin-top:8px; }
+
+    .controls { position:sticky; top:0; z-index:10; background:var(--bg); border-bottom:1px solid var(--line); padding:12px 0 10px; }
+    .search { position:relative; }
+    .search input { width:100%; font:inherit; font-size:1.1rem; color:var(--cream); background:var(--bg2); border:1px solid var(--line); border-radius:999px; padding:13px 44px 13px 20px; outline:none; }
+    .search input::placeholder { color:var(--muted); }
+    .search input::-webkit-search-cancel-button{display:none}
+    .search input:focus { border-color:var(--gold); }
+    .search button { position:absolute; right:8px; top:50%; transform:translateY(-50%); width:32px; height:32px; border:0; border-radius:50%; background:transparent; color:var(--gold); font-size:1.4rem; cursor:pointer; display:none; }
+    .search.has button { display:block; }
+    .row { display:flex; gap:8px; margin-top:10px; overflow-x:auto; scrollbar-width:none; padding-bottom:2px; }
+    .row::-webkit-scrollbar { display:none; }
+    .chip { flex:none; font:inherit; font-size:.9rem; color:var(--gold); background:transparent; border:1px solid var(--line); border-radius:999px; padding:6px 14px; cursor:pointer; display:inline-flex; align-items:center; gap:6px; text-decoration:none; white-space:nowrap; }
+    .chip:hover { border-color:var(--gold); }
+    .chip[aria-pressed="true"] { background:var(--gold); color:var(--bg); border-color:var(--gold); }
+    .chip svg { width:16px; height:16px; }
+
+    .legend { display:flex; flex-wrap:wrap; gap:6px 18px; font-size:.85rem; color:var(--muted); margin:18px 0 4px; }
+    .legend span { display:inline-flex; align-items:center; gap:6px; }
+    .status { font-size:.9rem; color:var(--muted); margin:6px 0 0; min-height:1.3em; }
+
+    section.cat { margin-top:38px; }
+    section.cat > h2 { font-size:clamp(1.5rem,4vw,2rem); font-weight:400; color:var(--gold); letter-spacing:-.01em; padding-bottom:8px; border-bottom:1px solid var(--line); }
+    .group { font-size:.8rem; letter-spacing:.18em; text-transform:uppercase; color:var(--muted); margin-bottom:-30px; }
+    .cat-note { color:var(--muted); font-style:italic; font-size:.92rem; margin-top:8px; }
+    .sub { color:var(--gold); font-size:.85rem; letter-spacing:.14em; text-transform:uppercase; margin:22px 0 -6px; }
+
+    .item { padding:16px 0; border-bottom:1px solid rgba(229,181,115,.12); }
+    .head { display:flex; justify-content:space-between; align-items:baseline; gap:16px; }
+    .name { font-size:1.2rem; color:var(--cream); display:flex; flex-wrap:wrap; align-items:center; gap:4px 10px; }
+    .price { color:var(--gold); font-size:1.15rem; white-space:nowrap; }
+    .desc { color:#d8cfbb; margin-top:4px; font-size:1rem; }
+    .meta { margin-top:8px; display:flex; flex-wrap:wrap; gap:8px; align-items:center; font-size:.85rem; color:var(--muted); }
+    .tag { display:inline-flex; align-items:center; gap:5px; border:1px solid var(--line); border-radius:999px; padding:2px 10px 2px 8px; color:var(--gold); }
+    .tag svg { width:16px; height:16px; }
+    .tag.spice { color:var(--chili); border-color:rgba(232,96,60,.4); }
+    .ico { display:inline-flex; vertical-align:middle; gap:1px; }
+    .ico svg { width:18px; height:18px; }
+    .chef-ico { color:var(--gold); }
+    .chili-ico { color:var(--chili); }
+    .variants { list-style:none; margin-top:8px; }
+    .variants li { display:flex; justify-content:space-between; gap:16px; padding:6px 0; border-top:1px dashed rgba(229,181,115,.15); }
+    .variants .vname { color:var(--cream); }
+    .variants .vdesc { display:block; color:#cfc6b2; font-size:.92rem; }
+    mark { background:rgba(229,181,115,.35); color:inherit; border-radius:3px; padding:0 1px; }
+
+    .empty { text-align:center; padding:60px 0; color:var(--muted); font-size:1.1rem; }
+    .empty button { margin-top:14px; }
+    footer { text-align:center; color:var(--muted); font-size:.85rem; padding:50px 20px 60px; }
+    @media (max-width:520px){ .wrap{padding:0 16px} .name{font-size:1.1rem} }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <a href="../index.html" aria-label="Dublin Pub &amp; Kitchen — home"><img class="logo" src="../images/logo.png" alt="Dublin Pub &amp; Kitchen" /></a>
+    <p>Menu</p>
+  </header>
+
+  <div class="controls">
+    <div class="wrap">
+      <div class="search" id="searchBox">
+        <input id="q" type="search" placeholder="Search dishes, e.g. paneer, burger, mutton…" aria-label="Search the menu" autocomplete="off" />
+        <button id="clear" type="button" aria-label="Clear search">×</button>
+      </div>
+      <div class="row" id="filters">
+        <button class="chip" id="fChef" aria-pressed="false"><span data-icon="chef"></span>Chef’s special</button>
+        <button class="chip" id="fSpicy" aria-pressed="false"><span data-icon="chili"></span>Spicy</button>
+      </div>
+      <div class="row" id="nav" aria-label="Jump to category"></div>
+    </div>
+  </div>
+
+  <main class="wrap">
+    <div class="legend" aria-label="Legend">
+      <span><span class="ico chef-ico" data-icon="chef"></span> Chef’s special</span>
+      <span><span class="ico chili-ico" data-icon="chili"></span> Spicy</span>
+      <span><span class="ico chili-ico" data-icon="chili2"></span> Very spicy</span>
+    </div>
+    <p class="status" id="status" role="status" aria-live="polite"></p>
+    <div id="menu"></div>
+  </main>
+
+  <footer>Prices in ₹. Please tell us about any allergies before ordering.</footer>
+
+<script>
+(() => {
+  // Icons — swap the SVG markup here to change them everywhere on the page.
+  const CHEF = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 14.5a4 4 0 0 1-.6-7.95A4.5 4.5 0 0 1 12 3a4.5 4.5 0 0 1 5.6 3.55A4 4 0 0 1 17 14.5V20H7z"/><path d="M7 17.5h10"/></svg>';
+  const CHILI = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.5 3.2c.6-.9 1.9-1 2.4-.1.4.7.1 1.5-.5 2 .5.6.9 1.4 1 2.3.6 6.3-4.8 13.5-13.4 14.1-1.6.1-2.6-.9-2.3-1.8.3-.8 1.2-.9 2.1-1.2 4.6-1.6 7.2-5.5 7.4-10.1 0-.8.3-1.5.8-2 .3-.3.5-.7.5-1.1.5-.6 1.4-.5 1.9.2.5-.2 1.1-.2 1.6-.1z"/></svg>';
+  const ICON = { chef:CHEF, chili:CHILI, chili2:CHILI+CHILI };
+  const paintIcons = root => root.querySelectorAll('[data-icon]').forEach(el => {
+    el.innerHTML = ICON[el.dataset.icon];
+    if (el.closest('.chip')) el.style.display = 'inline-flex';
+  });
+
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const slug = s => s.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+  const norm = s => String(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[’']/g,'');
+  const money = n => n == null ? '' : '₹' + Number(n).toLocaleString('en-IN');
+
+  let DATA = [], state = { q:'', chef:false, spicy:false };
+
+  const spiceLabel = n => n >= 2 ? 'Very spicy' : 'Spicy';
+  const chefTag = '<span class="tag" title="Chef’s special"><span class="chef-ico ico">'+CHEF+'</span>Chef’s special</span>';
+  const spiceTag = n => '<span class="tag spice" title="'+spiceLabel(n)+'"><span class="ico chili-ico">'+(CHILI.repeat(n>=2?2:1))+'</span>'+spiceLabel(n)+'</span>';
+
+  function haystack(sec, it) {
+    const parts = [sec.name, sec.group, it.sub, it.name, it.desc, it.portion];
+    (it.variants||[]).forEach(v => parts.push(v.name, v.desc));
+    if (it.chef) parts.push("chef special chefs special");
+    if (it.spice) parts.push("spicy");
+    if (it.spice > 1) parts.push("very spicy hot");
+    if (it.pork) parts.push("pork");
+    return norm(parts.join(' '));
+  }
+
+  function hl(text, terms) {
+    let out = esc(text);
+    terms.forEach(t => { if (t.length > 1) out = out.replace(new RegExp('(' + t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&') + ')(?![^<]*>)','gi'), '<mark>$1</mark>'); });
+    return out;
+  }
+
+  function itemHTML(it, terms) {
+    const h = t => hl(t, terms);
+    const tags = (it.chef ? chefTag : '') + (it.spice ? spiceTag(it.spice) : '') + (it.pork ? '<span class="tag">Contains pork</span>' : '');
+    const icons = (it.chef ? '<span class="ico chef-ico" title="Chef’s special">'+CHEF+'</span>' : '') + (it.spice ? '<span class="ico chili-ico" title="'+spiceLabel(it.spice)+'">'+CHILI.repeat(it.spice>=2?2:1)+'</span>' : '');
+    let html = '<article class="item"><div class="head"><div class="name"><span>'+h(it.name)+'</span></div>' + (it.price != null ? '<div class="price">'+money(it.price)+'</div>' : '') + '</div>';
+    if (it.desc) html += '<p class="desc">'+h(it.desc)+'</p>';
+    if (it.variants) {
+      html += '<ul class="variants">' + it.variants.map(v => '<li><span><span class="vname">'+h(v.name)+'</span>'+(v.desc?'<span class="vdesc">'+h(v.desc)+'</span>':'')+'</span><span class="price">'+money(v.price)+'</span></li>').join('') + '</ul>';
+    }
+    const meta = [];
+    if (it.portion) meta.push('<span>'+h(it.portion)+'</span>');
+    if (tags) meta.push(tags);
+    if (meta.length) html += '<div class="meta">'+meta.join('')+'</div>';
+    return html + '</article>';
+  }
+
+  function render() {
+    const terms = norm(state.q).split(/\s+/).filter(Boolean);
+    let shown = 0, html = '', lastGroup = null;
+    DATA.forEach(sec => {
+      const items = sec.items.filter(it =>
+        (!state.chef || it.chef) && (!state.spicy || it.spice) &&
+        terms.every(t => haystack(sec, it).includes(t)));
+      if (!items.length) return;
+      shown += items.length;
+      if (sec.group && sec.group !== lastGroup) {}
+      lastGroup = sec.group || null;
+      html += '<section class="cat" id="'+slug(sec.name)+'"><h2>'+hl(sec.name, terms)+'</h2>';
+      (sec.notes||[]).forEach(n => html += '<p class="cat-note">'+esc(n)+'</p>');
+      let sub = null;
+      items.forEach(it => {
+        if (it.sub && it.sub !== sub) html += '<h3 class="sub">'+esc(it.sub)+'</h3>';
+        sub = it.sub || null;
+        html += itemHTML(it, terms);
+      });
+      html += '</section>';
+    });
+    const filtered = terms.length || state.chef || state.spicy;
+    $('menu').innerHTML = html || '<div class="empty">No dishes found'+(state.q?' for “'+esc(state.q)+'”':'')+'.<br><button class="chip" id="reset">Clear search &amp; filters</button></div>';
+    $('status').textContent = filtered ? shown + (shown===1?' dish':' dishes') + ' found' : DATA.reduce((n,s)=>n+s.items.length,0) + ' dishes';
+    const r = $('reset'); if (r) r.onclick = reset;
+    $('searchBox').classList.toggle('has', !!state.q);
+    $('nav').style.display = filtered ? 'none' : '';
+  }
+
+  function reset() { state = { q:'', chef:false, spicy:false }; $('q').value=''; $('fChef').setAttribute('aria-pressed','false'); $('fSpicy').setAttribute('aria-pressed','false'); render(); }
+
+  function toggle(key, btn) { state[key] = !state[key]; btn.setAttribute('aria-pressed', state[key]); render(); }
+
+  paintIcons(document);
+  $('q').addEventListener('input', e => { state.q = e.target.value; render(); });
+  $('clear').onclick = () => { state.q=''; $('q').value=''; render(); $('q').focus(); };
+  $('fChef').onclick = e => toggle('chef', e.currentTarget);
+  $('fSpicy').onclick = e => toggle('spicy', e.currentTarget);
+
+  fetch('menu.json').then(r => { if(!r.ok) throw 0; return r.json(); }).then(d => {
+    DATA = d;
+    $('nav').innerHTML = d.map(s => '<a class="chip" href="#'+slug(s.name)+'">'+esc(s.name)+'</a>').join('');
+    render();
+  }).catch(() => { $('menu').innerHTML = '<div class="empty">Sorry, the menu could not be loaded. Please try again.</div>'; });
+})();
+</script>
+</body>
+</html>
